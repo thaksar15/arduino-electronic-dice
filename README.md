@@ -38,6 +38,14 @@ This individual college project demonstrates embedded programming, digital input
 | Segment G | D8 |
 | Push Button | D9 |
 
+## 📸 Project Gallery
+
+### Circuit View 1
+![Electronic Dice - Circuit View 1](images/dice1.webp)
+
+### Circuit View 2
+![Electronic Dice - Circuit View 2](images/dice2.webp)
+
 ## ⚙️ Working Principle
 
 1. When powered on, the display initially shows the number 1.
